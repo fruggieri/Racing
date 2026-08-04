@@ -1,0 +1,27 @@
+{
+  "name": "racing",
+  "version": "1.0.0",
+  "description": "Conector de WhatsApp basado en Baileys",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "send": "node src/send.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fruggieri/Racing.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/fruggieri/Racing/issues"
+  },
+  "homepage": "https://github.com/fruggieri/Racing#readme",
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^7.0.0-rc14",
+    "pino": "^10.3.1",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
